@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89560953885",
+    "project_id": "clinic-app-99e84",
+    "storage_bucket": "clinic-app-99e84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89560953885:android:0b33b02975c2306c4642f4",
+        "android_client_info": {
+          "package_name": "com.mobileclini.digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANBXXo4NlsDDzwnNp74DUGL7xReIodGb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
